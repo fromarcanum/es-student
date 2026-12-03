@@ -1,0 +1,35 @@
+задание: 4.2.1
+проект: 421-bme
+устройство: 2e8a:000a
+серийный номер: E6609103C3662D26
+порт: COM23
+начало: 2026-12-03T17:53:21
+   0.000 --> bme_id
+   0.001 <-- bme_id
+   0.003 <-- BME280_NOT_INITIALIZED
+   0.003 --> read_regs 0xD0 1
+   0.004 <-- read_regs 0xD0 1
+   0.005 <-- BME280_NOT_INITIALIZED
+   0.006 --> bme_init 0x76
+   0.007 <-- bme_init 0x76
+   0.008 <-- BME280_OK
+   0.008 --> bme_id
+   0.009 <-- bme_id
+   0.010 <-- BME280_OK
+   0.010 --> read_regs 0xD0 1
+   0.011 <-- read_regs 0xD0 1
+   0.012 <-- BME280_OK 0x60
+   0.013 --> bme_init 0x77
+   0.014 <-- bme_init 0x77
+   0.016 <-- Не удалось прочитать регистр ID
+   0.017 <-- BME280_IO_ERROR
+   0.017 --> read_regs 0xD0 1
+   0.018 <-- read_regs 0xD0 1
+   0.019 <-- BME280_NOT_INITIALIZED
+   0.020 --> bme_init 0x76
+   0.021 <-- bme_init 0x76
+   0.022 <-- BME280_OK
+   0.022 --> read_regs 0xD0 1
+   0.023 <-- read_regs 0xD0 1
+   0.024 <-- BME280_OK 0x60
+   0.024 Проверка 4.2.1 пройдена
