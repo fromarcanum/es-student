@@ -1,0 +1,55 @@
+задание: 4.1.5
+проект: 411-i2c-spi
+устройство: 2e8a:000a
+серийный номер: E6609103C3662D26
+порт: COM23
+начало: 2026-12-03T17:29:02
+   0.000 --> help
+   0.001 <-- help
+   0.003 <-- help             list of commands
+   0.005 <-- i2c_write_reg    <address> <register> <value>
+   0.006 <-- i2c_read_reg     <address> <register>
+   0.008 <-- spi_write        <cs> <command> <value>
+   0.010 <-- spi_read         <cs> <command> [pause_us]
+   0.010 --> spi_read 0x01 0x8a
+   0.011 <-- spi_read 0x01 0x8a
+   0.013 <-- error: usage spi_read <cs> <command> [pause_us]
+   0.014 --> i2c_read_reg 0x76 0xD0
+   0.015 <-- i2c_read_reg 0x76 0xD0
+   0.017 <-- i2c: addr 0x76 reg 0xD0 value 0x60
+   0.017 --> i2c_read_reg 0x43 0x01
+   0.018 <-- i2c_read_reg 0x43 0x01
+   0.019 <-- error: i2c transfer
+   0.020 --> spi_write 0x01 0x00 0x65
+   0.021 <-- spi_write 0x01 0x00 0x65
+   0.023 <-- spi: cs 0x01 command 0x00 sent 0x65
+   0.023 --> i2c_read_reg 0x42 0x01
+   0.024 <-- i2c_read_reg 0x42 0x01
+   0.026 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.026 --> i2c_write_reg 0x42 0x01 0x00
+   0.028 <-- i2c_write_reg 0x42 0x01 0x00
+   0.029 <-- i2c: addr 0x42 reg 0x01 sent 0x00
+   0.029 --> spi_read 0x01 0x81 0x64
+   0.030 <-- spi_read 0x01 0x81 0x64
+   0.032 <-- spi: cs 0x01 command 0x81 value 0x00
+   0.032 --> i2c_write_reg 0x42 0x00 0x65
+   0.034 <-- i2c_write_reg 0x42 0x00 0x65
+   0.035 <-- i2c: addr 0x42 reg 0x00 sent 0x65
+   0.035 --> spi_read 0x01 0x81 0x64
+   0.037 <-- spi_read 0x01 0x81 0x64
+   0.039 <-- spi: cs 0x01 command 0x81 value 0x01
+   0.039 --> spi_write 0x01 0x01 0x02
+   0.040 <-- spi_write 0x01 0x01 0x02
+   0.042 <-- spi: cs 0x01 command 0x01 sent 0x02
+   0.042 --> i2c_read_reg 0x42 0x01
+   0.043 <-- i2c_read_reg 0x42 0x01
+   0.045 <-- i2c: addr 0x42 reg 0x01 value 0x01
+   0.045 --> i2c_read_reg 0x42 0x00
+   0.047 <-- i2c_read_reg 0x42 0x00
+   0.049 <-- i2c: addr 0x42 reg 0x00 value 0xFF
+   0.049 --> spi_write 0x01 0x00 0x64
+   0.050 <-- spi_write 0x01 0x00 0x64
+   0.052 <-- spi: cs 0x01 command 0x00 sent 0x64
+   0.052 --> i2c_read_reg 0x42 0x01
+   0.054 <-- i2c_read_reg 0x42 0x01
+   0.055 <-- i2c: addr 0x42 reg 0x01 value 0x00
