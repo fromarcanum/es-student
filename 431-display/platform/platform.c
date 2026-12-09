@@ -128,7 +128,7 @@ pif_t *platform_init(void)
     pif.time.delay_ms = platform_delay_ms;
     pif.time.now_ms = platform_now_ms;
 
-    stdio_init_all();
+    // USB is initialized explicitly in main.c.
 
     return &pif;
 }

@@ -47,3 +47,9 @@
 [![3.2.7 Запись звука](https://github.com/fromarcanum/es-student/actions/workflows/check-3-2-7.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-3-2-7.yml)
 
 [![3.2.7д Запись в 8 бит](https://github.com/fromarcanum/es-student/actions/workflows/check-3-2-7d.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-3-2-7d.yml)
+
+
+[![4.3.1 ILI9341](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-1.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-1.yml)
+
+
+[![4.3.2 ILI9341](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-2.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-2.yml)
