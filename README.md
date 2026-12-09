@@ -56,3 +56,6 @@
 
 
 [![4.3.3 Geometry](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-3.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-3.yml)
+
+
+[![4.3.4 Text](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-4.yml/badge.svg)](https://github.com/fromarcanum/es-student/actions/workflows/check-4-3-4.yml)
