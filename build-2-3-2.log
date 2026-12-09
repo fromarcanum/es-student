@@ -1,0 +1,134 @@
+[  1%] Building ASM object pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/compile_time_choice.S.obj
+[  2%] Linking ASM executable bs2_default.elf
+[  2%] Built target bs2_default
+[  3%] Generating bs2_default.bin
+[  4%] Generating bs2_default_padded_checksummed.S
+[  4%] Building ASM object pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.obj
+[  4%] Built target bs2_default_library
+[  4%] Building C object CMakeFiles/231_firmware_template.dir/main.c.obj
+[  5%] Building C object CMakeFiles/231_firmware_template.dir/logging/log.c.obj
+[  6%] Building C object CMakeFiles/231_firmware_template.dir/device/device.c.obj
+C:/Repositories/pico/es-student/231-firmware-template/device/device.c: In function 'device_info':
+C:/Repositories/pico/es-student/231-firmware-template/device/device.c:39:37: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   39 |     printf("chip: manufacturer 0x%03x, part 0x%04x, revision %u\n",
+      |                                  ~~~^
+      |                                     |
+      |                                     unsigned int
+      |                                  %03lx
+   40 |            manufacturer, part, revision);
+      |            ~~~~~~~~~~~~              
+      |            |
+      |            uint32_t {aka long unsigned int}
+C:/Repositories/pico/es-student/231-firmware-template/device/device.c:39:50: warning: format '%x' expects argument of type 'unsigned int', but argument 3 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   39 |     printf("chip: manufacturer 0x%03x, part 0x%04x, revision %u\n",
+      |                                               ~~~^
+      |                                                  |
+      |                                                  unsigned int
+      |                                               %04lx
+   40 |            manufacturer, part, revision);
+      |                          ~~~~                     
+      |                          |
+      |                          uint32_t {aka long unsigned int}
+C:/Repositories/pico/es-student/231-firmware-template/device/device.c:39:63: warning: format '%u' expects argument of type 'unsigned int', but argument 4 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   39 |     printf("chip: manufacturer 0x%03x, part 0x%04x, revision %u\n",
+      |                                                              ~^
+      |                                                               |
+      |                                                               unsigned int
+      |                                                              %lu
+   40 |            manufacturer, part, revision);
+      |                                ~~~~~~~~                        
+      |                                |
+      |                                uint32_t {aka long unsigned int}
+[  7%] Building C object CMakeFiles/231_firmware_template.dir/profiling/profiling.c.obj
+[  8%] Building C object CMakeFiles/231_firmware_template.dir/stdio-text-protocol/stdio-text-protocol.c.obj
+[ 10%] Building C object CMakeFiles/231_firmware_template.dir/api/api.c.obj
+[ 11%] Building C object CMakeFiles/231_firmware_template.dir/api/api-callbacks.c.obj
+[ 12%] Building C object CMakeFiles/231_firmware_template.dir/led-task/led-task.c.obj
+[ 13%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj
+[ 14%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj
+[ 14%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2040/pico_platform/platform.c.obj
+[ 15%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.obj
+[ 16%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj
+[ 17%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_platform_panic/custom_panic_function.S.obj
+[ 19%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/hardware_claim/claim.c.obj
+[ 20%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj
+[ 21%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj
+[ 22%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj
+[ 23%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.obj
+[ 24%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_sync/sem.c.obj
+[ 24%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_sync/lock_core.c.obj
+[ 25%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_sync/mutex.c.obj
+[ 26%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_sync/critical_section.c.obj
+[ 28%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_time/time.c.obj
+[ 29%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_time/timeout_helper.c.obj
+[ 30%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj
+[ 31%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_util/datetime.c.obj
+[ 32%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_util/fixed_bitset.c.obj
+[ 33%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_util/pheap.c.obj
+[ 34%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/common/pico_util/queue.c.obj
+[ 34%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.obj
+[ 35%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj
+[ 37%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj
+[ 38%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.obj
+[ 39%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.obj
+[ 40%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj
+[ 41%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj
+[ 42%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.obj
+[ 43%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.obj
+[ 44%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.obj
+[ 44%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj
+[ 46%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.obj
+[ 47%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj
+[ 48%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj
+[ 49%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj
+[ 50%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.obj
+[ 51%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_rtc/rtc.c.obj
+[ 52%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj
+[ 53%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj
+[ 55%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj
+[ 55%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj
+[ 56%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.obj
+[ 57%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj
+[ 58%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.obj
+[ 59%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj
+[ 60%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj
+[ 61%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.obj
+[ 62%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj
+[ 64%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.obj
+[ 65%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj
+[ 65%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.obj
+[ 66%] Building CXX object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.obj
+[ 67%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj
+[ 68%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.obj
+[ 69%] Building ASM object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj
+[ 70%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj
+[ 71%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_clib_interface/cxa_guard.c.obj
+[ 73%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj
+[ 74%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj
+[ 75%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj
+[ 75%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj
+[ 76%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj
+[ 77%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.obj
+[ 78%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_usb_reset/usb_reset.c.obj
+[ 79%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj
+[ 80%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj
+[ 82%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.obj
+[ 83%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj
+[ 84%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj
+[ 85%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj
+[ 85%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj
+[ 86%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj
+[ 87%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj
+[ 88%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj
+[ 89%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj
+[ 91%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj
+[ 92%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj
+[ 93%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj
+[ 94%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj
+[ 95%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj
+[ 95%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/tusb.c.obj
+[ 96%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj
+[ 97%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj
+[ 98%] Building C object CMakeFiles/231_firmware_template.dir/C_/Repositories/pico/pico-sdk/src/rp2_common/pico_thread_local/thread_local.c.obj
+[100%] Linking CXX executable 231_firmware_template.elf
+[100%] Built target 231_firmware_template
